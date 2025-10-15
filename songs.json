@@ -1,0 +1,18 @@
+[
+  {
+    "id": "song-001",
+    "title": "River Lights",
+    "artist": "Chrissondill",
+    "genre": "Afrobeats",
+    "cover": "assets/covers/river-lights.jpg",
+    "file": "songs/river-lights.mp3"
+  },
+  {
+    "id": "song-002",
+    "title": "Desert Bloom",
+    "artist": "CD Collective",
+    "genre": "Hip-Hop",
+    "cover": "assets/covers/desert-bloom.jpg",
+    "file": "songs/desert-bloom.mp3"
+  }
+]

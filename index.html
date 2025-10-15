@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CD Music Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>CD Music Hub</h1>
+    <nav>
+      <button class="nav-btn" data-view="library">Library</button>
+      <button class="nav-btn" data-view="charts">Top 10</button>
+      <button class="nav-btn" data-view="favorites">Favorites</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="libraryView" class="view active">
+      <div id="songGrid" class="grid"></div>
+    </section>
+    <section id="chartsView" class="view">
+      <h2>Weekly Top 10</h2>
+      <ol id="topChart"></ol>
+    </section>
+    <section id="favoritesView" class="view">
+      <h2>Your Favorites</h2>
+      <div id="favoritesGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="player">
+      <canvas id="visualizer" height="50"></canvas>
+      <div class="player-controls">
+        <button id="prevBtn">⏮️</button>
+        <button id="playPauseBtn">▶️</button>
+        <button id="nextBtn">⏭️</button>
+        <span id="nowPlaying">No track selected</span>
+      </div>
+      <input id="seekBar" type="range" min="0" max="100" value="0" />
+    </div>
+  </footer>
+
+  <template id="songCardTemplate">
+    <div class="card">
+      <img class="cover" src="" alt="Cover" />
+      <h3 class="title"></h3>
+      <p class="artist"></p>
+      <p class="genre"></p>
+      <button class="play-btn">Play</button>
+      <button class="like-btn">❤ <span class="like-count">0</span></button>
+      <button class="vote-btn">⬆ Vote</button>
+    </div>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
